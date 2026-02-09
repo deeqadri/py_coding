@@ -1,0 +1,22 @@
+# conditions
+# string, numbers , bolean truth table 
+# and
+ #  t and f 
+ #  t and t 
+ #  f and t 
+ #or
+ #  t and f 
+ #  t and t 
+ #  f and t
+ #Not
+ #  t and f 
+ #  t and t 
+ #  f and t
+
+#string eg
+# >>> ipadd="1.1.1.1"
+#>>> print(ipadd)
+#1.1.1.1
+
+
+

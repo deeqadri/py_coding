@@ -1,0 +1,5 @@
+UITA-SW01
+IOS15.01
+10.1.0.1
+cisco 
+secret
